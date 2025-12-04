@@ -1,0 +1,12 @@
+<!----clear cart-->
+<%- include('partials/header') %>
+
+<div class="container">
+  <h2>Clear Cart</h2>
+  <p>Are you sure you want to remove all items from your cart?</p>
+
+  <form action="/cart/clear" method="post">
+    <button type="submit">Yes, clear cart</button>
+    <a href="/cart">Cancel</a>
+  </form>
+</div>
